@@ -14,7 +14,7 @@ IDENTITY - функция, которая возвращает переданн�
 Если data - массив, то в функции consumer необходим один параметр, если объект - два (ключ и значение).
 
 ```scala
-foreach([1, 2, 3], def(v) { print x})
+foreach([1, 2, 3], def(v) { print v })
 foreach({"key": 1, "key2": "text"}, def(key, value) { print key + ": " + value})
 ```
 
