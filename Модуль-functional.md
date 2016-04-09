@@ -89,3 +89,15 @@ f = combine(::f1, ::f2, ::f3)
 // равносильно
 f = def(f1, f2, f3) = f3(f2(f1))
 ```
+
+----
+
+`chain(data, func1, arg1, func2, arg2...)` - последовательно применяет функции с параметрами к данным.
+
+```scala
+result = chain([1,2,3,4,5],
+  ::filter, def(x) = x < 4,
+  ::map, def(x) = x * x)
+// равносильно
+result = map(filter([1,2,3,4,5], def(x) = x < 4), def(x) = x * x)
+```
