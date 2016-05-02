@@ -1,27 +1,4 @@
-OwnLang - интерпретируемый функциональный язык программирования с динамической типизацией.
+Documentation is available at [GitBook](https://www.gitbook.com/book/annimon/ownlang/details)
 
-## Синтаксис и основы языка
-
-* [[Комментарии]]
-* [[Строки]]
-* [[Типы]]
-* [[Циклы]]
-* [[Определение функций]]
-* [[Реструктуризующее присваивание]]
-* [[Pattern matching]] (сопоставление по образцу)
-
-## Модули
-
-*  [[Модуль-std]]
-*  [[Модуль-types]]
-*  [[Модуль-math]]
-*  [[Модуль-files]]
-*  [[Модуль-http]]
-*  [[Модуль-json]]
-*  [[Модуль-functional]]
-*  [[Модуль-robot]]
-*  [[Модуль-ounit]]
-*  [[Модуль-canvas]]
-*  [[Модуль-canvasfx]]
-*  [[Модуль-android]]
-*  [[Модуль-canvas_(android)]]
+* [English](https://www.gitbook.com/read/book/annimon/ownlang/en/)
+* [Русский](https://www.gitbook.com/read/book/annimon/ownlang/ru/)
