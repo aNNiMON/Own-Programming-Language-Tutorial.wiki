@@ -1,4 +1,4 @@
-Documentation is available at [GitBook](https://www.gitbook.com/book/annimon/ownlang/details)
+Documentation:
 
-* [English](https://www.gitbook.com/read/book/annimon/ownlang/en/)
-* [Русский](https://www.gitbook.com/read/book/annimon/ownlang/ru/)
+* [English](https://annimon.com/docs/ownlang/en/)
+* [Русский](https://annimon.com/docs/ownlang/ru/)
